@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+class timeconverter
+{
+private:
+    int hour, minute, sec;
+
+public:
+    void input()
+    {
+        cout << "ENTER HOUR: ";
+        cin >> hour;
+
+        cout << "ENTER MINUTE: ";
+        cin >> minute;
+
+        cout << "ENTER SECOND: ";
+        cin >> sec;
+    }
+    void convert()
+    {
+        int totalsecond;
+
+        totalsecond = (hour * 3600) + (minute * 60) + sec;
+
+        cout << "TOTAL SECOND: " << totalsecond;
+    }
+};
+int main()
+{
+    timeconverter t;
+
+    t.input();
+    t.convert();
+}

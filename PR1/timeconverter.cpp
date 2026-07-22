@@ -31,6 +31,6 @@ int main()
 {
     timeconverter t;
 
-    t.input();
-    t.convert();
+    t.settimeconvertdata();
+    t.gettimeconvertdata();
 }

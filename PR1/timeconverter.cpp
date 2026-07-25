@@ -7,7 +7,7 @@ private:
     int hour, minute, sec;
 
 public:
-    void input()
+    void settimeconvertdata()
     {
         cout << "ENTER HOUR: ";
         cin >> hour;
@@ -18,7 +18,7 @@ public:
         cout << "ENTER SECOND: ";
         cin >> sec;
     }
-    void convert()
+    void gettimeconvertdata()
     {
         int totalsecond;
 
@@ -31,6 +31,6 @@ int main()
 {
     timeconverter t;
 
-    t.input();
-    t.convert();
+    t.settimeconvertdata();
+    t.gettimeconvertdata();
 }

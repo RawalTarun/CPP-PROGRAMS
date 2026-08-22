@@ -155,4 +155,4 @@ public:
         cout << "Term = " << term
              << " Months" << endl;
     }
-};
+}
